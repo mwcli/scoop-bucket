@@ -1,19 +1,19 @@
 {
-    "version": "0.6.2",
+    "version": "0.6.3",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/mwcli/mwcli/releases/download/v0.6.2/mw_0.6.2_windows_amd64.zip",
+            "url": "https://github.com/mwcli/mwcli/releases/download/v0.6.3/mw_0.6.3_windows_amd64.zip",
             "bin": [
                 "mw.exe"
             ],
-            "hash": "1b77e4875e620f9fef94ba210e43a77bbd491e9076e8bfd050b8973f25321a06"
+            "hash": "9477b98de826e1e1dd81bba721ab0aa1684199e8174448d0f1f1c66b94b9e14d"
         },
         "arm64": {
-            "url": "https://github.com/mwcli/mwcli/releases/download/v0.6.2/mw_0.6.2_windows_arm64.zip",
+            "url": "https://github.com/mwcli/mwcli/releases/download/v0.6.3/mw_0.6.3_windows_arm64.zip",
             "bin": [
                 "mw.exe"
             ],
-            "hash": "7ce7bc3773fd110ff0f78aff44a9f663787cf080c150bbb32533a2a0604b2840"
+            "hash": "8d782d21650d0ce42e91aa9a4686d68116531836b166ecb95a5d1410d94490f6"
         }
     },
     "homepage": "https://github.com/mwcli/mwcli",
